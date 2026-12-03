@@ -29,7 +29,7 @@ The landing page (`index.html`) is **self-contained** — its styles live in an 
 
 ## Web app subdomain (not hosted here)
 
-`https://app.downwindtracker.com` is the signed-in web app. It runs on Fly.io (app `downwind-web-prod`, code in the `paddle_code` repo), not on Netlify. The "Sign in" links in the `index.html` nav and footer point to it.
+`https://app.downwindtracker.com` is the signed-in web app. It runs on Fly.io (app `downwind-web-prod`, code in the `downwind` repo), not on Netlify. The "Sign in" links in the `index.html` nav and footer point to it.
 
 - DNS lives in Namecheap: the `app` **A** and **AAAA** records point at Fly's IPs for `downwind-web-prod`. Leave them alone when you change the apex/`www` Netlify records.
 - Don't add `app.downwindtracker.com` as a Netlify domain; Fly issues its certificate.
